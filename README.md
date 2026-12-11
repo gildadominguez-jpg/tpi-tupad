@@ -24,3 +24,17 @@ Repositorio de práctica para la capacitación de docentes tutores de Organizaci
 Propuesta académica basada en un organismo real, con datos ficticios y procesos sujetos a validación.
 
 Estado del proyecto: Entrega 1 aprobada; Entrega 2 en preparación
+
+## Historias de usuario
+
+### HU01 - Consulta del estado del reclamo (Issue #2)
+
+Como consumidor, quiero consultar el estado de mi reclamo en línea, para conocer en qué etapa se encuentra su tramitación.
+
+### HU02 - Notificaciones automáticas (Issue #3)
+
+Como consumidor, quiero recibir notificaciones cuando se produzcan cambios en mi expediente, para mantenerme informado sin realizar consultas reiteradas.
+
+### HU03 - Registro de actuaciones administrativas (Issue #4)
+
+Como agente de Defensa del Consumidor, quiero registrar las actuaciones administrativas y actualizar el estado de los reclamos, para garantizar su trazabilidad y mantener informados a los consumidores.
