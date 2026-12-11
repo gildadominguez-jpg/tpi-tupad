@@ -1,5 +1,24 @@
 # TPI - Organización Empresarial 2027
 
-Repositorio de práctica para la capacitación de docentes tutores.
-Universidad Tecnológica Nacional (UTN).
-Tecnicatura Universitaria en Programación a Distancia.
+## Organización seleccionada
+Dirección de Defensa del Consumidor de Mendoza.
+
+## Proyecto tecnológico
+Sistema de trazabilidad y seguimiento de reclamos de consumidores.
+
+## Problemática
+El desconocimiento del estado de tramitación de los reclamos puede generar incertidumbre, desconfianza y una percepción de inactividad del organismo, aun cuando se estén realizando actuaciones administrativas o esperando una respuesta de la empresa reclamada.
+
+## Propuesta de solución
+Desarrollar un sistema de información que permita a los consumidores consultar el estado de sus expedientes, conocer las actuaciones realizadas, recibir notificaciones y visualizar las etapas pendientes del procedimiento.
+
+## Objetivo general
+Mejorar la trazabilidad de los reclamos, la transparencia de la gestión pública y la comunicación entre el organismo y los consumidores.
+
+## Autora
+Gilda Domínguez.
+
+## Contexto académico
+Repositorio de práctica para la capacitación de docentes tutores de Organización Empresarial - UTN TUPAD 2027.
+
+Propuesta académica basada en un organismo real, con datos ficticios y procesos sujetos a validación.
