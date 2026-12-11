@@ -22,3 +22,5 @@ Gilda Domínguez.
 Repositorio de práctica para la capacitación de docentes tutores de Organización Empresarial - UTN TUPAD 2027.
 
 Propuesta académica basada en un organismo real, con datos ficticios y procesos sujetos a validación.
+
+Estado del proyecto: en curso
