@@ -23,4 +23,4 @@ Repositorio de práctica para la capacitación de docentes tutores de Organizaci
 
 Propuesta académica basada en un organismo real, con datos ficticios y procesos sujetos a validación.
 
-Estado del proyecto: en curso
+Estado del proyecto: Entrega 1 aprobada
