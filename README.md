@@ -55,7 +55,7 @@ Como agente de Defensa del Consumidor, quiero registrar las actuaciones administ
 - El sistema deberá generar una notificación cuando se produzca un cambio de estado del expediente.
 - La notificación deberá incluir el número de expediente, la fecha y una descripción de la novedad que pueda comunicarse al consumidor.
 - Las notificaciones deberán enviarse dentro de las 24 horas posteriores al registro del cambio.
-- El sistema deberá conservar un historial de las notificaciones enviadas.
+- El sistema deberá conservar un historial de las notificaciones, registrando el número de expediente, la fecha y hora de envío, el destinatario, el contenido de la notificación y el resultado del envío (enviado o fallido).
 - La notificación deberá indicar si el consumidor necesita realizar alguna acción.
 
 ### HU03 - Registro de actuaciones administrativas (Issue #4)
@@ -63,7 +63,7 @@ Como agente de Defensa del Consumidor, quiero registrar las actuaciones administ
 - El agente deberá identificarse mediante su usuario y contraseña.
 - El sistema deberá permitir registrar nuevas actuaciones administrativas.
 - Cada actuación deberá quedar asociada al expediente, la fecha, la hora y el agente responsable.
-- El agente podrá actualizar el estado del reclamo según las etapas del procedimiento.
+- El agente podrá actualizar el estado del reclamo según las etapas del procedimiento: recibido, en evaluación, en trámite, en instancia de conciliación, resuelto y archivado.
 - El sistema deberá permitir identificar quién debe realizar la próxima acción: el consumidor, la empresa reclamada o el organismo.
 - El sistema deberá conservar el historial de modificaciones del expediente.
 - El agente deberá poder identificar qué información está habilitada para la consulta del consumidor.
